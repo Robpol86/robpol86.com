@@ -15,7 +15,7 @@ classifiers = [
 requires-python = ">=3.14"
 dependencies = [
     "ablog",
-    "myst-parser[linkify]",
+    "myst-parser[linkify]==5.1.0",  # TODO unpin
     "sphinx",
     "sphinx-book-theme==1.1.4",  # TODO unpin
     "sphinx-copybutton",
@@ -24,6 +24,7 @@ dependencies = [
     "sphinx-thumb-image",
     "sphinxcontrib-youtube",
     "sphinxext-opengraph",
+    "pygments==2.20.0",  # TODO remove
 ]
 
 [project.urls]

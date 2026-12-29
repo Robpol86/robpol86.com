@@ -33,5 +33,6 @@ if ${COMPATIBILITY}; then
       echo "Warning: kernel version doesn't end with +, ignoring."
       exit 0
   esac
+  # shellcheck disable=SC2336
   cp -r "/lib/modules/${other_version}" "${DESTDIR}/lib/modules/"
 fi
