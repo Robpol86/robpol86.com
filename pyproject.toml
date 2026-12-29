@@ -24,7 +24,6 @@ dependencies = [
     "sphinx-thumb-image",
     "sphinxcontrib-youtube",
     "sphinxext-opengraph",
-    "pygments==2.20.0",  # TODO remove
 ]
 
 [project.urls]
